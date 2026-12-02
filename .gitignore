@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+# ISO dan file besar hasil build
+*.iso
+*.md5
+*.sha256
+
+# data lokal: akun uji VM, laporan yang berisi identitas, log mentah
+docs/vm-test-akun.txt
+docs/*.docx
+docs/log-customize.txt
+
+# bukti proses untuk laporan, disimpan lokal
+screenshots/
+tools/make_report.py
